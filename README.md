@@ -21,7 +21,7 @@ I am an Agent Engineering intern in [Kosa](https://www.getkosa.ai/), work on fas
 </picture>
 
 <!-- FEATURED-REPOS:START -->
-<a href="https://github.com/StevenWang-CY/township"><img alt="township — AI residents deliberate civic questions in a living pixel town — a replayable, scenario-first simulation engine. — 11 stars — Python" src="https://raw.githubusercontent.com/StevenWang-CY/StevenWang-CY/main/assets/featured-0.svg?v=20261204-r5-s11" width="846" /></a>
+<a href="https://github.com/StevenWang-CY/township"><img alt="township — AI residents deliberate civic questions in a living pixel town — a replayable, scenario-first simulation engine. — 12 stars — Python" src="https://raw.githubusercontent.com/StevenWang-CY/StevenWang-CY/main/assets/featured-0.svg?v=20261204-r5-s12" width="846" /></a>
 
 <a href="https://github.com/StevenWang-CY/SILKern."><img alt="SILKern. — Deterministic sparse-index localization for Apple silicon (MLX/Metal) and CUDA/Triton, with stable ordering, a Python oracle, and reproducible evidence. — 7 stars — Python" src="https://raw.githubusercontent.com/StevenWang-CY/StevenWang-CY/main/assets/featured-1.svg?v=20261204-r5-s7" width="846" /></a>
 <!-- FEATURED-REPOS:END -->
